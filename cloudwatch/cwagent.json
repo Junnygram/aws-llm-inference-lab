@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "namespace": "CWAgent",
+    "append_dimensions": {
+      "InstanceId": "${aws:InstanceId}"
+    },
+    "metrics_collected": {
+      "nvidia_gpu": {
+        "measurement": [
+          "utilization_gpu",
+          "memory_used",
+          "memory_total",
+          "temperature_gpu",
+          "power_draw"
+        ],
+        "metrics_collection_interval": 60
+      }
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "widgets": [
+    {
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 24,
+      "height": 3,
+      "properties": {
+        "markdown": "## LLM inference lab GPU metrics\nCloudWatch agent `nvidia_smi` metrics, collected every 60 seconds. T4 and H200 are in us-east-1. H100 is in eu-north-1. These graphs show the measured runs. A 60-second sample can miss a short inference burst."
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 3,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "T4 GPU memory used",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_memory_used", "InstanceId", "i-0264d1e428d5a3134", "name", "Tesla T4", "index", "0", "arch", "Turing"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 3,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "T4 GPU utilization",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_utilization_gpu", "InstanceId", "i-0264d1e428d5a3134", "name", "Tesla T4", "index", "0", "arch", "Turing"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 9,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "H100 GPU memory used",
+        "region": "eu-north-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_memory_used", "InstanceId", "i-0946e73f83a5bc72c", "name", "NVIDIA H100 80GB HBM3", "index", "0", "arch", "Hopper"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 9,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "H100 GPU utilization",
+        "region": "eu-north-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_utilization_gpu", "InstanceId", "i-0946e73f83a5bc72c", "name", "NVIDIA H100 80GB HBM3", "index", "0", "arch", "Hopper"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 15,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "H200 GPU memory used, all eight GPUs",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_memory_used", "InstanceId", "i-08c691ed2da580375", "name", "NVIDIA H200", "index", "0", "arch", "Hopper"],
+          [".", ".", ".", ".", ".", ".", ".", "1", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "2", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "3", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "4", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "5", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "6", ".", "."],
+          [".", ".", ".", ".", ".", ".", ".", "7", ".", "."]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 12,
+      "y": 15,
+      "width": 12,
+      "height": 6,
+      "properties": {
+        "title": "H200 GPU utilization, GPU 0",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "view": "timeSeries",
+        "metrics": [
+          ["CWAgent", "nvidia_smi_utilization_gpu", "InstanceId", "i-08c691ed2da580375", "name", "NVIDIA H200", "index", "0", "arch", "Hopper"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 0,
+      "y": 21,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "T4 GPU power",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "metrics": [
+          ["CWAgent", "nvidia_smi_power_draw", "InstanceId", "i-0264d1e428d5a3134", "name", "Tesla T4", "index", "0", "arch", "Turing"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 8,
+      "y": 21,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "H100 GPU power",
+        "region": "eu-north-1",
+        "stat": "Maximum",
+        "period": 60,
+        "metrics": [
+          ["CWAgent", "nvidia_smi_power_draw", "InstanceId", "i-0946e73f83a5bc72c", "name", "NVIDIA H100 80GB HBM3", "index", "0", "arch", "Hopper"]
+        ]
+      }
+    },
+    {
+      "type": "metric",
+      "x": 16,
+      "y": 21,
+      "width": 8,
+      "height": 6,
+      "properties": {
+        "title": "H200 GPU power, GPU 0",
+        "region": "us-east-1",
+        "stat": "Maximum",
+        "period": 60,
+        "metrics": [
+          ["CWAgent", "nvidia_smi_power_draw", "InstanceId", "i-08c691ed2da580375", "name", "NVIDIA H200", "index", "0", "arch", "Hopper"]
+        ]
+      }
+    }
+  ]
+}
