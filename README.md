@@ -29,7 +29,6 @@ This folder holds the files needed to reproduce the article lab.
 - `docs/troubleshooting.md` FP16 OOM, SSH, metrics, and curl
 - `docs/cleanup.md` teardown commands
 - `benchmarks/results/` measured notes and the FP16 crash log
-- `article-draft.md` the article draft
 - `screenshots/article/` the article screenshots
 
 ## T4 order
